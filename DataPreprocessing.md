@@ -10,7 +10,7 @@ Purchased is the dependent variable and we need to find the correlation between 
 <h1>Data cleaning</h1>
 In real-world data comes with lot of missing values and we need to fill the missing values to get the better results
 * some will thinks of deleting the missing values rows but I believe that deleting the rows will result in loss of data.
-In above dataset, we have missing values in Salary and Age. to fill I use the <h4>Imputer</h4> class from sklearn.preprocessing library
+In above dataset, we have missing values in Salary and Age. to fill I use the <b>Imputer</b> class from sklearn.preprocessing library<br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/miss.PNG]]
 <h1>Data Integration</h1>
 We need to encode the categorical data into numerical values so that it can be understandable by the machine learning algorithms in computing
