@@ -24,5 +24,15 @@ With regressor, I try to predict the test values of salary with test values of Y
 #predicting the new observation
 y_pred = regressor.predict(test_X)<br>                                                                               </br>
 Now I am plotting the regression model using matplotlib.pyplot library <br>                                          </br>
+<h3> code</h3>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/linear/documentation/ploting.PNG]]
+
+we need to scatter the train set in the graph <br>                                                              </br>
+Now plot the line regression line with x_train and x_predicted values from the regeressor<br>                   </br>
+and we need to label according to the need
+and similar steps were followed even to plot the test values
+below is the output
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/linear/documentation/output.PNG]]
+
 
 
