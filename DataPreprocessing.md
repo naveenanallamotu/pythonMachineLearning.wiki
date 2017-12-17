@@ -14,21 +14,24 @@ In above dataset, we have missing values in Salary and Age. to fill I use the <b
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/miss.PNG]]
 <h1>Data Integration</h1>
 We need to encode the categorical data into numerical values so that it can be understandable by the machine learning algorithms in computing
-First we need to numerical values by <h4>LabelEncoder</h4> and then to dummy variable by using <h4>OneHotEncoder</h4>
+First we need to numerical values by <b>LabelEncoder</b> and then to dummy variable by using <b>OneHotEncoder</b>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/encoding.PNG]]
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/cateo.PNG]]
 <h1>Data Spliting</h1>
-To avoid overfitting we divide the data into train and test set I used the <h4>train_test_split</h4> class from <h4>cross_validation</h4>
+To avoid overfitting we divide the data into train and test set I used the <b>train_test_split</b> class from <b>cross_validation</b>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/Z.PNG]]
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/X.PNG]]
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/y.PNG]]
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/Z.PNG]]
 <h1>Feature scaling</h1>
 Feature scaling is a method used to standardize the range of independent variables or features of data. In data processing, it is also known as data normalization and is generally performed during the data preprocessing step
-To do that I used <h4>StandardScalar</h4> class 
+To do that I used <b>StandardScalar</b> class
+<br> </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/Z.PNG]]
 <h3>Trained scaled image</h3>
+ <br> </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/scaled.PNG]]
 <h3> Test scaled  images </h3>
+ <br> </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/scaled2.PNG]]
 
 
