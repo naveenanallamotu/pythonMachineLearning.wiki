@@ -1,0 +1,15 @@
+Multiple linear regression is all extension to simple linear regression instead of one independent  variable we are having  multiple independent variables
+Equation modifies into 
+Y= b0 + b1X1 + b2X2.............bnXn<br>                                                                            </br>
+To build this model we are having different techniques
+* All-In
+* Forward selection
+* Backward Elimination
+* Bidirectional Elimination
+* Score comparison
+Here I choose Backward Elimination to implement multiple linear Regression
+<h3>Implementation</h3>
+Importing the data set I choose the Startups dataset
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dataset1.PNG]]
+
+It has 
