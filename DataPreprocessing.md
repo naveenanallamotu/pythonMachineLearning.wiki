@@ -27,7 +27,8 @@ Feature scaling is a method used to standardize the range of independent variabl
 To do that I used <h4>StandardScalar</h4> class 
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/scale%20and%20split.PNG]]
 <h3>Trained scaled image</h3>
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/scale%20and%20split.PNG]]
+
+[[![](https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/scale%20and%20split.PNG)]]
 <h3> Test scaled  images </h3>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/scaled2.PNG]]
 
