@@ -21,3 +21,9 @@ from sklearn.linear_model import LinearRegression
 regressor = LinearRegression()
 regressor.fit(train_X,train_Y)
 I build regressor for the train data with use of both dependent variables and Independent variables
+With regressor, I try to predict the test values of salary with test values of YearsExperince
+#predicting the new observation
+y_pred = regressor.predict(test_X)
+Now I am plotting the regression model using matplotlib.pyplot library <br></br>
+
+
