@@ -1,7 +1,7 @@
 LinearRegression is a simple model which attempts to build relationships between a dependent variable and single independent variable  <br>                                                                                           </br>
-We usually write  linear regression line in the form Y = b0 + b1X, <br>                                              </br>
-  <br>                                          </br>  where X is the explanatory variable and 
-  <br>                                         <br></br> Y is the dependent variable. 
+We usually write  linear regression line in the form Y = b0 + b1X,
+  <br>                                          </br> where X is the explanatory variable and 
+  <br>                                         <br></br> Y is the dependent variable. <br>                           </br>
 The slope of the line is b1, and b0 is the intercept (the value of y when x = 0).
 for examples, we can estimate the salary of the person using YearsExperinces and import and data and did some preprocessing on that  <br>                                                                                          </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/linear/documentation/dataset.PNG]]
