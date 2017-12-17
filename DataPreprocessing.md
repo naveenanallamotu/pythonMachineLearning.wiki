@@ -18,10 +18,10 @@ First we need to numerical values by <h4>LabelEncoder</h4> and then to dummy var
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/encoding.PNG]]
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/cateo.PNG]]
 <h1>Data Spliting</h1>
-To avoid overfitting we divide the data into train and test set I used the <h4>train_test_split</h4> class from <h4>cross_validation</h4?
+To avoid overfitting we divide the data into train and test set I used the <h4>train_test_split</h4> class from <h4>cross_validation</h4>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/X.PNG]]
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/y.PNG]]
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/xtest%20train.PNG]]
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/Z.PNG]]
 <h1>Feature scaling</h1>
 Feature scaling is a method used to standardize the range of independent variables or features of data. In data processing, it is also known as data normalization and is generally performed during the data preprocessing step
 To do that I used <h4>StandardScalar</h4> class 
