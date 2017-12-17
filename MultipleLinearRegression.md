@@ -11,5 +11,11 @@ Here I choose Backward Elimination to implement multiple linear Regression
 <h3>Implementation</h3>
 Importing the data set I choose the Startups dataset
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dataset1.PNG]]
-
-It has 
+<h3>Independent variable X</h3>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/indepe.PNG]]
+<h3>Dependent variable Y </h3>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dependent.PNG]]
+<h3>Encoded them into dummay variable</h3>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dummyvariable.PNG]]
+To avoid dummy variable trap we need to remove one dummy variable<br>                                               </br>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dummy.PNG]]
