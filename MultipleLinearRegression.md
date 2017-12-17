@@ -29,6 +29,9 @@ To build this model we are having different techniques
 * Backward Elimination
 * Bidirectional Elimination
 * Score comparison
+I just run the simple regression on th e equation and predicted the values and comparing values
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/result.PNG]]
+then I run the backward elimination.
 Here I choose Backward Elimination to implement multiple linear Regression
 <h3>Implementation</h3>
 Importing the data set I choose the Startups dataset
@@ -43,5 +46,14 @@ To avoid dummy variable trap we need to remove one dummy variable<br>           
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dummy.PNG]]
 <b>code</b><br>                                                                                                     </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/preprocessing.PNG]]
-In python the statsmodel library doesn't include the constant so we need to add the extra column with onesin that
+<h3>Adding constant</h3>
+In python, the statsmodel library doesn't include the constant so we need to add the extra column with ones in that
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/addingX0.PNG]]
+I divided them into test and train sets
+I run the regression model on trainset 
+<b>code</b>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/code.PNG]]
+Here with summary The I check the Lower the p values higher the Significant values.
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/summary.PNG]]
+After backward elimination, I found that R&D&spend is the siginificant variable 
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/summary.PNG]]
