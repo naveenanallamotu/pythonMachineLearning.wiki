@@ -2,11 +2,11 @@ Data Preprocessing is a very essential and important step to be performed on the
 With this Preprocessing, we transform the data into a format that will be more easily and effectively processed for the purpose of the user
 I perform the following steps 
 I took the data set with four column country and Age, salary, purchased
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/dataset.PNG]]
 <h4>Independent varibles</h4>
 Country, age, and salary 
 <h4>Dependent varible</h4>
 Purchased is the dependent variable and we need to find the correlation between the independent variable and dependent variable to add some leverage to business but before doing that we need to preprocess data to have effective results. the following steps
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/dataset.PNG]]
 <h1>Data cleaning</h1>
 In real-world data comes with lot of missing values and we need to fill the missing values to get the better results
 * some will thinks of deleting the missing values rows but I believe that deleting the rows will result in loss of data.
