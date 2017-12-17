@@ -41,5 +41,7 @@ Importing the data set I choose the Startups dataset
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dummyvariable.PNG]]
 To avoid dummy variable trap we need to remove one dummy variable<br>                                               </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/dummy.PNG]]
-<b>code</b>
+<b>code</b><br>                                                                                                     </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/preprocessing.PNG]]
+In python the statsmodel library doesn't include the constant so we need to add the extra column with onesin that
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/multipleRegression/documentation/addingX0.PNG]]
