@@ -1,6 +1,5 @@
-Support Vector Regression is one of the non linear  regression model, which has low bias and high variance  it is well suited for the prediction of the value rather than inference
-
-Implementation
+Support Vector Regression is one of the non-linear regression models, which has low bias and high variance  it is well suited for the prediction of the value rather than inference
+I used the 'rbf' kernel to implement SVR apart from we are having 
 Implementation.
 The data I took is salary database of the company. It consists of the position of employee and their salary with data I am trying to predict the salary of an intermediate level employee salary. who is having the 6.5 years of experience.
 
@@ -18,7 +17,7 @@ Now we need to apply the regression to the following is the code
 
 Predicting the value of the 6.5 years.
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/SupportVectorRegression/documentation/perdicted%20value.PNG]] 
-visualizing the results of the 
+visualizing the results of the regression
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/SupportVectorRegression/documentation/graph.PNG]]
 
 
