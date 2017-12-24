@@ -11,9 +11,20 @@ The data I took is salary database of the company. It consists of the position o
 
 As I took the very small dataset, Splitting of data into test and train sets.
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/data.PNG]]
-It has many unnecessary columns so only One level.
+It has many unnecessary columns so only One level and it has <b>Independent variable</b>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/independent.PNG]]
+<b> dependent variable</b>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/dependent.PNG]]
+for polynomial regression, we need to multiple x^2 and X^3 values to the equation after that the dataset becomes as follow
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/polynomialFeatures.PNG]]
+Now we need to apply the regression to the following is the code 
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/polynomailRe.PNG]]
 
+Predicting the value of the 6.5 years.
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/predicting.PNG]] 
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/perdictedvalues.PNG]]
+Comparing the visual graph of both linear and polynomial regression
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/polynomialRegression/documentation/graph.PNG]]
 
 
 
