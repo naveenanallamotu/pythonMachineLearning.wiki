@@ -7,7 +7,7 @@ Mall_customer database consist o information about their gender and annual incom
 
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/HierarchicalClustering/documenttation/data.PNG]]
 <br>                                                                                                                </br>
-Features consider for building the model;
+Features consider for building the model;<br>                                                                       </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/HierarchicalClustering/documenttation/features.PNG]]
 <br>                                                                                                                 </br>
 And it is unsupervised learning we don't know what is an optimal number of clusters to divide the data.
