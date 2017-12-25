@@ -12,6 +12,8 @@ To find the optimal number of cluster, we need to build the elbowgraph.<br>     
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/Kmeans/documenttation/elbowgraph.PNG]]<br>                                                                                                             </br>
 From this, I concluded 5 is the optimal number of clusters
 code is<br>                                                                                                          </br>
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/Kmeans/documenttation/code.PNG]]
-Then we have a dataframe with clusters number for corresponding index
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/Kmeans/documenttation/cluster_data.PNG]]
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/Kmeans/documenttation/code.PNG]],br>          </br>
+Then we have a dataframe with clusters number for corresponding index<br>                                           </br>
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/Kmeans/documenttation/cluster_data.PNG]]<br>  </br>
+visualing the clusters
+[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/Kmeans/documenttation/graph.PNG]]
