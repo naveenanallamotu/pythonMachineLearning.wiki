@@ -1,7 +1,7 @@
 It is an unsupervised learning used to categorize the data without knowing the what type of category we are making.
 k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster.
 
-Mall_customer database consist o information about their gender and annual income and age and the company calculated the spending score of a customer based on frequency and amount spend while shopping. Now we need to divide the customers into groups for their having different types of marketing strategies for each group to add leverage to the business and wise spend of marketing money.
+Mall_customer database consist o information about their gender and annual income and age and the company calculated the spending score of a customer based on frequency and amount spend while shopping. Now we need to divide the customers into groups for their having different types of marketing strategies for each group to add leverage to the business and wise spend of marketing money.<br>                                                                                     </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/HierarchicalClustering/documenttation/data.PNG]]
 <br>                                                                                                                </br>
 Features consider for building the model;<br>                                                                       </br>
