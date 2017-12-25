@@ -12,7 +12,7 @@ As many other regression algorithms, this Support vector didn't scale the values
 <br>                                                                                                              </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/SupportVectorRegression/documentation/scaledX.PNG]]
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/SupportVectorRegression/documentation/scaledY.PNG]]
-Now we need to apply the regression to the following is the code <br>                                               </br>
+Now we need to apply the regression and following is the code <br>                                               </br>
 [[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/SupportVectorRegression/documentation/code.PNG]]
 
 Predicting the value of the 6.5 years.<br>                                                                          </br>
